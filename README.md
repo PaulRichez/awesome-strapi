@@ -19,6 +19,7 @@ Strapi is an open source Node.js Headless CMS to easily build customizable APIs
   - [Other](#other)
 - [Showcase](#showcase)
 - [One-Click & Deployment](#one-click--deployment)
+- [Developer Tools](#developer-tools)
 - [Strapi v4](#strapi-v4)
   - [Starters & Templates](#starters--templates)
   - [Plugins & Providers](#plugins--providers)
@@ -91,6 +92,10 @@ Strapi is an open source Node.js Headless CMS to easily build customizable APIs
 ## One-Click & Deployment
 
 As of December 2021, we no longer support one-click options as it goes against the methodology of how we hope to see Strapi users deploying their projects.
+
+## Developer Tools
+
+- [DevKit for Strapi](https://devkit-for-strapi.paulrichez.fr) - VS Code extension + MCP server: accurate autocomplete, diagnostics, navigation and refactoring for Strapi magic strings (v4 & v5).
 
 ## Strapi v4
 
